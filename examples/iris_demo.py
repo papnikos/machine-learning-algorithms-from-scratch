@@ -24,7 +24,7 @@ def main():
     X_scaled = scaler.fit_transform(X)
 
     kmeans = KMeans(n_clusters=3, random_state=42).fit(X_scaled)
-    mean_shift = MeanShift(bandwidth=1.3).fit(X_scaled)
+    mean_shift = MeanShift(bandwidth=1.8).fit(X_scaled)
 
     pca = PCA(n_components=2, random_state=42)
     X_2d = pca.fit_transform(X_scaled)

@@ -65,10 +65,9 @@ def main():
     plot_decision_surface(axes[1], soft_margin_model, X_train_soft, y_train_soft, "Soft-margin linear kernel")
     plot_decision_surface(axes[2], polynomial_model, X_train_poly, y_train_poly, "Polynomial kernel")
 
-    handles, labels = axes[0].get_legend_handles_labels()
-    fig.legend(handles, labels, loc="upper center", ncol=3)
     fig.suptitle("SVM decision boundaries on synthetic datasets")
-    fig.tight_layout(rect=[0, 0, 1, 0.93])
+    axes[0].legend(loc="lower right", fontsize=9)
+    fig.tight_layout(rect=[0, 0, 1, 0.95])
     fig.savefig(output_path, dpi=180)
     print(f"Saved plot to: {output_path}")
 
